@@ -10,7 +10,9 @@ My work combines a background in Informatics with professional experience in bus
 
 | Project | Focus Area | Status |
 |---------|------------|--------|
-| [SYNTRA](projects/SYNTRA.md) | Business Management & Enterprise Software | In Development |
+| [SYNTRA](projects/SYNTRA.md) | Business Operations & Organizational Management | In Development |
+| [ORDYNEX](projects/ORDYNEX.md) | Consulting Management & Digital Transformation | In Development |
+| [TREVYON](projects/TREVYON.md) | Project & Portfolio Management | In Development |
 | [FRIDAY](projects/FRIDAY.md) | Local AI & Voice Assistants | In Development |
 | [NORIA](projects/NORIA.md) | AI-Powered Email Automation | In Development |
 | [DOMA](projects/DOMA.md) | Real Estate & PropTech | Functional Prototype |
@@ -21,11 +23,28 @@ My work combines a background in Informatics with professional experience in bus
 ## Featured Projects
 
 ### [SYNTRA — Business Operating System](projects/SYNTRA.md)
+
 **Status:** In active development
 
-An integrated business management platform designed for consulting firms, combining CRM, project and task management, financial data and business process workflows.
+A Business Operating System focused on organizational management, employee and department structures, reporting hierarchies, operational workflows and role-oriented access control.
 
-**Tech Stack:** React, TypeScript, Vite, C#, ASP.NET Core (.NET 8), SQL Server.
+**Tech Stack:** React, TypeScript, Tailwind CSS, PostgreSQL, Supabase.
+
+### [ORDYNEX — Consulting Management Platform](projects/ORDYNEX.md)
+
+**Status:** In active development
+
+An enterprise-oriented consulting management platform with separate Consultant Workspace and Client Portal environments. Its implemented foundation includes multi-tenant organization management, authentication, role-based permissions, invitations and database-level security.
+
+**Tech Stack:** Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Playwright.
+
+### [TREVYON — Enterprise Project Management Platform](projects/TREVYON.md)
+
+**Status:** In active development
+
+A project and portfolio management platform designed to connect strategic planning with project execution, resource allocation, financial monitoring and performance analytics. The initial frontend architecture, bilingual interface infrastructure and automated testing pipeline have been established.
+
+**Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Playwright, GitHub Actions. Supabase/PostgreSQL integration planned.
 
 ### [FRIDAY — Personal AI Assistant](projects/FRIDAY.md)
 **Status:** In active development
