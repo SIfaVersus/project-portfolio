@@ -14,7 +14,7 @@ My work combines a background in Informatics with professional experience in bus
 | [ORDYNEX](projects/ORDYNEX.md) | Consulting Management & Digital Transformation | In Development |
 | [TREVYON](projects/TREVYON.md) | Project & Portfolio Management | In Development |
 | [FRIDAY](projects/FRIDAY.md) | Local AI & Voice Assistants | In Development |
-| [NORIA](projects/NORIA.md) | AI-Powered Email Automation | In Development |
+| [NORIA](projects/NORIA.md) | AI-Powered Email Automation | UI Complete · Sending in Development |
 | [DOMA](projects/DOMA.md) | Real Estate & PropTech | Functional Prototype |
 | [ROAVIA](projects/ROAVIA.md) | Travel Planning & TravelTech | Functional Prototype |
 
@@ -54,11 +54,18 @@ A Windows AI assistant designed to run local large language models without relyi
 **Tech Stack:** Electron, React, TypeScript, Vite, llama.cpp, Qwen3, Whisper.cpp, Piper.
 
 ### [NORIA — AI-Powered Email Management System](projects/NORIA.md)
-**Status:** In active development
 
-A desktop application for managing email campaigns, contacts and audience segmentation. Includes AI-assisted content generation and safeguards for responsible email sending.
+**Status:** Desktop UI Complete · Email Delivery in Development
 
-**Tech Stack:** Electron, React, TypeScript, Vite, SQLite, OpenAI API. AWS SES/SNS integration in progress.
+An AI-powered Windows desktop application for contact management, email composition, campaign preparation and reporting.
+
+Features include contact importing, recipient consent management, rich-text email editing, AI writing assistance, personalized previews, safety checks and reporting interfaces.
+
+The desktop UI is complete, with six real application screenshots available in the project showcase. Reliable end-to-end email sending remains under development.
+
+**Tech Stack:** Electron, React, TypeScript, Vite, SQLite, OpenAI API, Brevo (integration in development).
+
+**[View NORIA Screenshots & Project Details](projects/NORIA.md#application-screenshots)
 
 ### [DOMA — Real Estate Discovery Platform](projects/DOMA.md)
 **Status:** Functional prototype
